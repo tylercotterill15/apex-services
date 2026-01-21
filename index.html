@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Services</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(135deg, #111, #333);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    nav {
+      background-color: #111;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    .cta {
+      background-color: #ffcc00;
+      color: #111;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .cta h2 {
+      margin-bottom: 15px;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 28px;
+      background-color: #111;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Apex Services</h1>
+    <p>Lawn Care • Junk Removal • Property Services</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#work">Our Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Apex Services is a teen‑run, locally owned small business based in Apex, NC, providing reliable lawn care, junk removal, and property services.
+      We offer both weekly maintenance and one‑time jobs, focusing on honest pricing, strong work ethic, and results you can see.
+      If you want dependable service while supporting a motivated local business, we’re ready to help.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Lawn Care & Maintenance</h3>
+        <p>Weekly or one‑time mowing, edging, trimming, and yard cleanups. Perfect for homeowners who want a clean, consistent lawn.</p>
+      </div>
+      <div class="card">
+        <h3>Junk Removal</h3>
+        <p>Fast removal of unwanted items, yard debris, and clutter. You point — we load, haul, and clean up.</p>
+      </div>
+      <div class="card">
+        <h3>Property Services</h3>
+        <p>Pressure washing, light hauling, and custom jobs around your property. Ask us — if we can do it, we will.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Our Previous Work</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      We believe in letting our work speak for itself. Below are examples of lawns we’ve maintained, cleanouts we’ve completed,
+      and properties we’ve improved for customers in Apex and surrounding areas.
+    </p>
+    <div class="services" style="margin-top:30px;">
+      <div class="card">Before & After Lawn Care</div>
+      <div class="card">Junk Removal Jobs</div>
+      <div class="card">Property Cleanups</div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <h2>Get a Free Quote</h2>
+    <p>Call or email us today for quick pricing and fast service.</p>
+    <p><strong>Phone:</strong> <a href="tel:19195489829">(919) 548-9829</a></p>
+    <a href="tel:19195489829">Call Now</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Apex Services • Lawn Care & Junk Removal</p>
+  </footer>
+
+</body>
+</html>
